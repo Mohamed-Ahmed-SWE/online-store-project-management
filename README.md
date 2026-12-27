@@ -75,6 +75,10 @@ python plan.py
 |---|---|
 | ![Network diagram, part 1](docs/images/network1.jpg) | ![Network diagram, part 2](docs/images/network2.jpg) |
 
+## License
+
+[MIT](LICENSE)
+
 ## Author
 
 Mohamed Ahmed, Computer Science student. [GitHub](https://github.com/Mohamed-Ahmed-SWE)
