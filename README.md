@@ -10,7 +10,11 @@ This is a plan, not a working website. It was made for the Project Management co
 
 
 
-Uploading online-store-plan.mp4…
+
+
+https://github.com/user-attachments/assets/c8825fe2-f06e-4041-9c1c-a9533feb41fc
+
+
 
 
 
