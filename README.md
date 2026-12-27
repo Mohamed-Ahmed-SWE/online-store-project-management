@@ -8,9 +8,17 @@ This is a plan, not a working website. It was made for the Project Management co
 
 ## Demo video
 
-<!-- PUT THE VIDEO LINK HERE -->
+
+
+Uploading online-store-plan.mp4…
+
+
 
 [Download the video](docs/online-store-plan.mp4) (63 seconds, with voice and captions)
+
+## Team
+
+Mohamed Ahmed, Ziad Ashraf Abdelfattah, John Nabil, Hassan Ahmed Fouad, Ahmed Hossam Eldeen, Alley Eldin Tamer Reyad and Ahmed Moataz Abdallah Mohamed Kandil.
 
 ## Result
 
